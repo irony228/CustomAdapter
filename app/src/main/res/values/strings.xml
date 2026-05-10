@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Custom Adapter</string>
+    <string name="sortSex">Пол</string>
+    <string name="sortName">Имя</string>
+    <string name="sortPhone">Номер телефона</string>
+    <string name="sort_by">Сортировать по:</string>
+</resources>

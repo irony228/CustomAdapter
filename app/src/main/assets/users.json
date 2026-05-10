@@ -1,0 +1,67 @@
+[
+  {
+    "name":"Владимир",
+    "sex": "MAN",
+    "phoneNumber": "+7123456789"
+  },
+  {
+    "name": "Виктория",
+    "sex": "WOMAN",
+    "phoneNumber": "+7145697789"
+  },
+  {
+    "name":"Иван",
+    "sex": "MAN",
+    "phoneNumber": "+7538337895"
+  },
+  {
+    "name": "Пётр",
+    "sex": "MAN",
+    "phoneNumber": "+79687856796"
+  },
+  {
+    "name":"Дарья",
+    "sex": "WOMAN",
+    "phoneNumber": "+7123456789"
+  },
+  {
+    "name": "Аноним",
+    "sex": "UNKNOWN",
+    "phoneNumber": "+***********"
+  },
+  {
+    "name": "Мэри",
+    "sex": "CAT",
+    "phoneNumber": "-"
+  },
+  {
+    "name": "Кевин",
+    "sex": "PENGUIN",
+    "phoneNumber": "-"
+  },
+  {
+    "name": "Максим",
+    "sex": "MAN",
+    "phoneNumber": "+79161112233"
+  },
+  {
+    "name": "Алиса",
+    "sex": "WOMAN",
+    "phoneNumber": "+79262223344"
+  },
+  {
+    "name": "Денис",
+    "sex": "MAN",
+    "phoneNumber": "+79363334455"
+  },
+  {
+    "name": "Ольга",
+    "sex": "WOMAN",
+    "phoneNumber": "+79464445566"
+  },
+  {
+    "name": "Робот",
+    "sex": "UNKNOWN",
+    "phoneNumber": "+70000000000"
+  }
+]
